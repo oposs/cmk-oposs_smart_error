@@ -11,7 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Every release now reaches the plugin's page oposs-smart-error on the Checkmk Exchange (exchange.checkmk.com) on its own; until now it was uploaded by hand and could lag behind GitHub. Checkmk reviews each upload before the Exchange shows it.
+
 ### Fixed
+
+- README.md did not show the placeholders in the service names `SMART Errors <device_path> (<serial>)` and `SMART Background Scan <device>`, so they read "SMART Errors ()" and "SMART Background Scan". They now show.
 
 ## 1.3.1 - 2026-11-06
 ### New
