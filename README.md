@@ -157,7 +157,7 @@ Each monitored drive will show:
 - Amount of data processed
 - Current service state based on configured thresholds
 
-The service name format is "SMART Errors <device_path> (<serial>)", with
+The service name format is `SMART Errors <device_path> (<serial>)`, with
 the last 8 characters of the serial number, for example
 "SMART Errors /dev/sda (2JG5LEHB)". A disk behind a RAID controller also
 carries its device type: "SMART Errors /dev/bus/0 megaraid,1 (2JG5LEHB)".
@@ -171,7 +171,7 @@ WDC WUH721818AL5204 (16.4 TiB) S/N: 2JG5LEHB (sda), Read ECC delayed: 321, Read:
 
 SAS drives read their whole surface on their own while idle and log every
 sector they could not read. For each drive with such a log, the plugin adds a
-**SMART Background Scan <device>** service:
+`SMART Background Scan <device>` service:
 
 - Scan status and progress. "No scans active" (scanning off on the drive) is WARN, a halted scan is WARN or CRIT.
 - Completed scans, the lifetime average time per scan, and the time since the
